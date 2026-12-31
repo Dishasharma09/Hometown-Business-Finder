@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jind Business Finder</title><link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"></head><body>
+<nav><b>Jind Business Finder</b><a href="#map">Map</a><a href="#insights">Insights</a><a href="#leads">Top 20</a><a href="#all">Directory</a><button id="theme">Dark mode</button></nav>
+<header><h1>Which businesses in Jind need a website?</h1><p id="lead"></p></header>
+<section class="filters">
+<input id="q" type="search" placeholder="Search name or address" aria-label="Search">
+<select id="cat" aria-label="Category"></select>
+<select id="web" aria-label="Website"><option value="">Website: all</option><option value="No">No website</option><option value="Yes">Has website</option></select>
+<select id="rate" aria-label="Rating"><option value="0">Any rating</option><option value="4">4.0 and above</option><option value="4.5">4.5 and above</option></select>
+<label><input id="ph" type="checkbox"> Has phone</label><button id="reset">Reset filters</button></section>
+<div id="stats" class="stats"></div>
+<section id="map"><h2>Map</h2><p class="key"><i class="red"></i>No website <i class="green"></i>Has website</p><div id="mapbox"></div></section>
+<section id="insights"><h2>Insights</h2><ul id="notes"></ul><div class="two"><div><h3>Website gap by category</h3><div id="gap"></div></div><div><h3>Website gap by review count</h3><div id="pop"></div></div></div>
+<button data-dl="gap">Download category analysis</button></section>
+<section id="leads"><h2>Top 20 companies to contact</h2><p>Businesses with a phone number and no website, ranked by lead score.</p><div class="scroll"><table id="top"></table></div><button data-dl="top">Download top 20</button></section>
+<section id="all"><h2>Directory</h2><div class="scroll"><table id="dir"></table></div><button id="more">Show more</button> <button data-dl="dir">Download filtered list</button></section>
+<footer>Real Google Maps data collected through SerpApi on <span id="day"></span>. It does not cover every business in Jind, and a missing website on a listing does not prove there is none. Built by Disha Sharma with HTML, CSS and JavaScript.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script src="data.js"></script><script src="script.js"></script></body></html>
