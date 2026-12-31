@@ -14,6 +14,6 @@ Which businesses in Jind, Haryana need a website? Google Maps listings were fetc
     streamlit run app.py
 
 ## Limitations
-- Each search returns at most about 20 results, so this is a sample, not every business in Jind.
+- This is real data fetched live from Google Maps, but it does not cover every business in Jind (about 20 results per search).
 - A missing website on Google Maps does not prove the business has none.
 - Categories come from the search used to find each place.
