@@ -2,6 +2,8 @@
 
 Week 2, ReadyNest Corp Winter Internship 2026-27 (Data Analytics).
 
+**Website:** https://dishasharma09.github.io/Hometown-Business-Finder/Jind_Website/
+
 **Live app:** https://hometown-business-finder.streamlit.app/
 
 Which businesses in Jind, Haryana need a website? Google Maps listings fetched through SerpApi on 2026-12-31.
